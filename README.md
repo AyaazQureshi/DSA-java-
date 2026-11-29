@@ -22,6 +22,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
@@ -41,6 +42,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0061-rotate-list) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 ## Two Pointers
@@ -51,4 +53,8 @@
 |  |
 | ------- |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
