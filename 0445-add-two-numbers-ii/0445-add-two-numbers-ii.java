@@ -28,7 +28,7 @@ class Solution {
            ListNode t = dummy;
             int carry=0;int digit=0; int sum =0;
              while(t1!=null || t2!=null){
-                int x = (t1 != null) ? t1.val : 0;
+                int x = (t1 != null) ? t1.val : 0;  // gpt
                 int y = (t2 != null) ? t2.val : 0;
                  sum = x+y+carry;
                  digit = sum%10;
@@ -36,12 +36,12 @@ class Solution {
                 ListNode a = new ListNode(digit);
                 t.next = a;
                 t=a;
-                if(t1 != null) t1 = t1.next;
+                if(t1 != null) t1 = t1.next; // condition gpt
                 if(t2 != null) t2 = t2.next;
              }
 
                 dummy = dummy.next;
-             if(carry>0){
+             if(carry==1){
                 ListNode b = new ListNode(carry);
                 t.next = b;
              }
