@@ -22,8 +22,6 @@ class Solution {
         return prev;
     }
     public ListNode addTwoNumbers(ListNode t1, ListNode t2) {
-    //    ListNode t1 =  reverseList(l1);
-    //        ListNode t2 =  reverseList(l2);
            ListNode dummy = new ListNode(-1);
            ListNode t = dummy;
             int carry=0;int digit=0; int sum =0;
@@ -40,6 +38,7 @@ class Solution {
                 if(t2 != null) t2 = t2.next;
              }
 
+            dummy = dummy.next;
                 
              if(carry==1){
                 ListNode b = new ListNode(carry);
@@ -47,6 +46,6 @@ class Solution {
              }
 
              
-             return dummy.next;
+             return dummy;
     }
 }
