@@ -44,6 +44,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0061-rotate-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0725-split-linked-list-in-parts](https://github.com/AyaazQureshi/DSA-java-/tree/master/0725-split-linked-list-in-parts) |
 ## Two Pointers
@@ -58,4 +59,12 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
+## Depth-First Search
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
