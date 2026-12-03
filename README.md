@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AyaazQureshi/DSA-java-/tree/master/0001-two-sum) |
+| [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AyaazQureshi/DSA-java-/tree/master/0001-two-sum) |
+| [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
 ## String
 |  |
@@ -73,4 +75,8 @@
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Counting
+|  |
+| ------- |
+| [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 <!---LeetCode Topics End-->
