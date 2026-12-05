@@ -51,6 +51,7 @@
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0725-split-linked-list-in-parts](https://github.com/AyaazQureshi/DSA-java-/tree/master/0725-split-linked-list-in-parts) |
+| [1669-merge-in-between-linked-lists](https://github.com/AyaazQureshi/DSA-java-/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Two Pointers
