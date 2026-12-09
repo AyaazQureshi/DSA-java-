@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AyaazQureshi/DSA-java-/tree/master/0001-two-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -63,6 +64,7 @@
 ## Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
@@ -93,6 +95,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 ## Design
@@ -103,4 +106,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
