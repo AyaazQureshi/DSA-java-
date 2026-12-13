@@ -22,6 +22,7 @@
 ## String
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0061-rotate-list) |
+| [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyaazQureshi/DSA-java-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -71,6 +73,7 @@
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
+| [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -98,6 +101,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 ## Monotonic Stack
 |  |
