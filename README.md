@@ -24,6 +24,7 @@
 | ------- |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
+| [1544-make-the-string-great](https://github.com/AyaazQureshi/DSA-java-/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [3110-score-of-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/3110-score-of-a-string) |
@@ -76,6 +77,7 @@
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
+| [1544-make-the-string-great](https://github.com/AyaazQureshi/DSA-java-/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Recursion
