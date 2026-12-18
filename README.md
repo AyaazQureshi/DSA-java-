@@ -23,6 +23,7 @@
 ## String
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
+| [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -75,6 +77,7 @@
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
+| [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
