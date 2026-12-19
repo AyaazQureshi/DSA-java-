@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/AyaazQureshi/DSA-java-/tree/master/0001-two-sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyaazQureshi/DSA-java-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
@@ -19,6 +20,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AyaazQureshi/DSA-java-/tree/master/0001-two-sum) |
+| [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
 ## String
@@ -82,6 +84,7 @@
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
 | [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
+| [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
@@ -123,6 +126,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AyaazQureshi/DSA-java-/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
