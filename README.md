@@ -35,6 +35,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3110-score-of-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/3110-score-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyaazQureshi/DSA-java-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
@@ -76,6 +77,7 @@
 | ------- |
 | [0061-rotate-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0061-rotate-list) |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyaazQureshi/DSA-java-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -151,4 +153,8 @@
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 <!---LeetCode Topics End-->
