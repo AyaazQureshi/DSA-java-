@@ -9,6 +9,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyaazQureshi/DSA-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
+| [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [0739-daily-temperatures](https://github.com/AyaazQureshi/DSA-java-/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
@@ -70,6 +71,7 @@
 | [0061-rotate-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0061-rotate-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
+| [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [0725-split-linked-list-in-parts](https://github.com/AyaazQureshi/DSA-java-/tree/master/0725-split-linked-list-in-parts) |
 | [1669-merge-in-between-linked-lists](https://github.com/AyaazQureshi/DSA-java-/tree/master/1669-merge-in-between-linked-lists) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -142,6 +144,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
+| [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -161,4 +164,8 @@
 | ------- |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
