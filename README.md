@@ -12,6 +12,7 @@
 | [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [0739-daily-temperatures](https://github.com/AyaazQureshi/DSA-java-/tree/master/0739-daily-temperatures) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
+| [1732-find-the-highest-altitude](https://github.com/AyaazQureshi/DSA-java-/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -168,4 +169,8 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/AyaazQureshi/DSA-java-/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
