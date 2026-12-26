@@ -21,6 +21,7 @@
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -28,6 +29,7 @@
 | [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -67,6 +69,7 @@
 | ------- |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -136,6 +139,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
