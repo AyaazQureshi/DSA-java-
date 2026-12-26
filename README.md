@@ -14,6 +14,7 @@
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
 | [1732-find-the-highest-altitude](https://github.com/AyaazQureshi/DSA-java-/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AyaazQureshi/DSA-java-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -48,6 +49,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyaazQureshi/DSA-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
@@ -109,6 +111,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/AyaazQureshi/DSA-java-/tree/master/0002-add-two-numbers) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -130,6 +133,7 @@
 | ------- |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
@@ -169,6 +173,7 @@
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
 |  |
 | ------- |
