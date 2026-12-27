@@ -99,6 +99,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/AyaazQureshi/DSA-java-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
 | [0227-basic-calculator-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/AyaazQureshi/DSA-java-/tree/master/0232-implement-queue-using-stacks) |
 | [0445-add-two-numbers-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/AyaazQureshi/DSA-java-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AyaazQureshi/DSA-java-/tree/master/0503-next-greater-element-ii) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/AyaazQureshi/DSA-java-/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/AyaazQureshi/DSA-java-/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/AyaazQureshi/DSA-java-/tree/master/0901-online-stock-span) |
 ## Data Stream
@@ -179,6 +181,7 @@
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/AyaazQureshi/DSA-java-/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/0622-design-circular-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
