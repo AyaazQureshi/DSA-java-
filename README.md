@@ -44,6 +44,7 @@
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3110-score-of-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/3110-score-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyaazQureshi/DSA-java-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AyaazQureshi/DSA-java-/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -55,6 +56,7 @@
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/AyaazQureshi/DSA-java-/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/AyaazQureshi/DSA-java-/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2965-find-missing-and-repeated-values](https://github.com/AyaazQureshi/DSA-java-/tree/master/2965-find-missing-and-repeated-values) |
+| [3894-traffic-signal-color](https://github.com/AyaazQureshi/DSA-java-/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -140,6 +142,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AyaazQureshi/DSA-java-/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
