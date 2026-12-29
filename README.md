@@ -13,6 +13,7 @@
 | [0739-daily-temperatures](https://github.com/AyaazQureshi/DSA-java-/tree/master/0739-daily-temperatures) |
 | [0942-di-string-match](https://github.com/AyaazQureshi/DSA-java-/tree/master/0942-di-string-match) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AyaazQureshi/DSA-java-/tree/master/1441-build-an-array-with-stack-operations) |
 | [1732-find-the-highest-altitude](https://github.com/AyaazQureshi/DSA-java-/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/AyaazQureshi/DSA-java-/tree/master/1748-sum-of-unique-elements) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -114,6 +115,7 @@
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1021-remove-outermost-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AyaazQureshi/DSA-java-/tree/master/1441-build-an-array-with-stack-operations) |
 | [1544-make-the-string-great](https://github.com/AyaazQureshi/DSA-java-/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -145,6 +147,7 @@
 | ------- |
 | [0844-backspace-string-compare](https://github.com/AyaazQureshi/DSA-java-/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/AyaazQureshi/DSA-java-/tree/master/0946-validate-stack-sequences) |
+| [1441-build-an-array-with-stack-operations](https://github.com/AyaazQureshi/DSA-java-/tree/master/1441-build-an-array-with-stack-operations) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
