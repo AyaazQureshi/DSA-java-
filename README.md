@@ -45,6 +45,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/AyaazQureshi/DSA-java-/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [3110-score-of-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/3110-score-of-a-string) |
+| [3174-clear-digits](https://github.com/AyaazQureshi/DSA-java-/tree/master/3174-clear-digits) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AyaazQureshi/DSA-java-/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/AyaazQureshi/DSA-java-/tree/master/3894-traffic-signal-color) |
 ## Math
@@ -117,6 +118,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AyaazQureshi/DSA-java-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/AyaazQureshi/DSA-java-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
+| [3174-clear-digits](https://github.com/AyaazQureshi/DSA-java-/tree/master/3174-clear-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -146,6 +148,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AyaazQureshi/DSA-java-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/AyaazQureshi/DSA-java-/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2390-removing-stars-from-a-string](https://github.com/AyaazQureshi/DSA-java-/tree/master/2390-removing-stars-from-a-string) |
+| [3174-clear-digits](https://github.com/AyaazQureshi/DSA-java-/tree/master/3174-clear-digits) |
 | [3842-toggle-light-bulbs](https://github.com/AyaazQureshi/DSA-java-/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/AyaazQureshi/DSA-java-/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
